@@ -1,3 +1,20 @@
+
+## Deep Learning
+
+Focus | Recommended Udemy Course | Why it's a good fit
+-- | -- | --
+Deep Learning with PyTorch | PyTorch for Deep Learning Bootcamp: Zero to Mastery (Andrei Neagoie & Daniel Bourke) | PyTorch is increasingly preferred in research and advanced AI roles. This course is highly rated and comprehensive (52+ hours), taking you from theory to building practical models like CNNs (Computer Vision) and RNNs (Sequences/Text).
+Alternative (TensorFlow) | Complete Tensorflow 2 and Keras Deep Learning Bootcamp (Jose Portilla / Lazy Programmer) | TensorFlow is great for large-scale, enterprise production environments. If you prefer Google's ecosystem, this course provides a rigorous, project-based approach using the industry-standard Keras API.
+
+## ML Ops
+
+Focus | Recommended Udemy Course | Why it's a good fit
+-- | -- | --
+End-to-End MLOps Bootcamp: Build, Deploy, and Automate ML | Instructor: Krish Naik (or similar comprehensive MLOps bootcamp) | This course is specifically designed to teach you how to take a Python model and deploy it. It covers crucial tools like MLflow (for tracking), Docker (for packaging the model), and Kubernetes (for scaling). It directly ties your Java/DevOps learning to the Python world.
+Key Learning: How to create a robust CI/CD pipeline for model re-training and monitoring—a core DevOps function applied to ML. |   |  
+
+
+
 ## Core Machine Learning & Deep Learning
 
 Skill Category | Specific Keywords/Tools
